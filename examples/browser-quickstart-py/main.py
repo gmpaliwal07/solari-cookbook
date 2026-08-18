@@ -11,6 +11,8 @@ import os
 from solari_browser import Solari
 
 
+import utils.transport
+import utils.session
 async def main() -> None:
     solari = Solari(api_key=os.environ["SOLARI_API_KEY"])
 
